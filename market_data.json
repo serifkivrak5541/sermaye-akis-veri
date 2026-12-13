@@ -2,8 +2,8 @@
   "schema_version": 1,
   "market": "BIST",
   "timezone": "Europe/Istanbul",
-  "published_at_utc": "2026-12-13T18:35:19Z",
-  "published_at_tr": "2026-12-13T21:35:19+03:00",
+  "published_at_utc": "2026-12-13T18:43:25Z",
+  "published_at_tr": "2026-12-13T21:43:25+03:00",
   "record_count": 0,
   "source_record_counts": {
     "burkut": 0,
