@@ -1,32 +1,48 @@
 {
-  "radar": "AI Tavan Radar - YAHOO_FINANCE",
-  "engine_version": "source-unavailable-wrapper",
-  "mode": "UNAVAILABLE",
-  "status": "SOURCE_UNAVAILABLE",
+  "radar": "AI Tavan Radar - Yahoo Finance",
+  "engine_version": "1.1-independent-yahoo-spark-chart-1m",
+  "mode": "INTRADAY_1M",
+  "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "YAHOO_FINANCE",
-  "scan_cycle_id": "2026-12-15T20:02",
+  "scan_cycle_id": "2026-12-15T20:12",
   "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T20:02:53.306399+00:00",
-  "generated_at_tr": "2026-12-15T23:02:53.306399+03:00",
+  "generated_at_utc": "2026-12-15T20:13:43.645623+00:00",
+  "generated_at_tr": "2026-12-15T23:13:43.645623+03:00",
   "max_data_age_minutes": 20,
-  "universe": {
-    "source_rows": 0,
-    "fresh_timestamp_symbols": 0,
-    "universe_total_symbols": 0,
-    "coverage_pct": 0,
-    "stale_or_unverifiable_symbols_excluded": 0
+  "market_context": {
+    "breadth_positive_pct": null,
+    "universe_count": 0
   },
+  "universe": {
+    "universe_total_symbols": 627,
+    "source_rows": 627,
+    "fresh_timestamp_symbols": 0,
+    "coverage_pct": 0.0,
+    "stale_or_unverifiable_symbols_excluded": 627
+  },
+  "universe_note": "Sembol listesi yalnizca tarama evrenini tanimlar; fiyat, degisim, hacim ve zaman damgalari Yahoo Finance'ten bagimsiz cekilir.",
   "market_snapshot": [],
   "modules": {
     "tavan_adaylari": {
+      "model": "YAHOO_1M_PRE_LIMIT_PRICE_VOLUME",
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
       "selected_count": 0,
       "candidates": []
     },
     "tavan_devam_adaylari": {
+      "model": "YAHOO_1M_CONTINUATION_PRICE_VOLUME",
+      "classification_threshold_pct": 9.0,
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
       "selected_count": 0,
       "candidates": []
     }
   },
-  "error_message": "YAHOO RADAR HATASI: Yahoo radar icin yeterli BIST sembol evreni bulunamadi.",
-  "data_note": "Bu tarama dongusunda kaynak verisi alinamadi; onceki dongunun adaylari guncel aday olarak kullanilmaz."
+  "score_note": "0-100 siralama puanidir; olasilik veya getiri garantisi degildir.",
+  "data_note": "Yalnizca Yahoo Finance chart 1m verisi kullanilir. Sembol bazinda Yahoo zaman damgasi 20 dakikadan eskiyse aday havuzuna alinmaz. Yahoo resmi API degil, erisim kesilebilir veya gecikmeli olabilir."
 }
