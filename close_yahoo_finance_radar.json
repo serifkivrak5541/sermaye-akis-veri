@@ -1,35 +1,51 @@
 {
-  "radar": "AI Tavan Radar - YAHOO_FINANCE",
-  "engine_version": "source-unavailable-wrapper",
+  "radar": "AI Tavan Radar - Yahoo Finance",
+  "engine_version": "1.1-independent-yahoo-spark-chart-1m",
   "mode": "END_OF_DAY_CLOSE",
-  "status": "SOURCE_UNAVAILABLE",
+  "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "YAHOO_FINANCE",
-  "scan_cycle_id": "CLOSE-2026-12-15T20:02+00:00",
+  "scan_cycle_id": "CLOSE-2026-12-15T20:03+00:00",
   "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T20:02:38.475297+00:00",
-  "generated_at_tr": "2026-12-15T23:02:38.475297+03:00",
-  "max_data_age_minutes": 20,
-  "universe": {
-    "source_rows": 0,
-    "fresh_timestamp_symbols": 0,
-    "universe_total_symbols": 0,
-    "coverage_pct": 0,
-    "stale_or_unverifiable_symbols_excluded": 0
+  "generated_at_utc": "2026-12-15T20:05:09.886399+00:00",
+  "generated_at_tr": "2026-12-15T23:05:09.886399+03:00",
+  "max_data_age_minutes": 240,
+  "market_context": {
+    "breadth_positive_pct": null,
+    "universe_count": 0
   },
+  "universe": {
+    "universe_total_symbols": 627,
+    "source_rows": 627,
+    "fresh_timestamp_symbols": 0,
+    "coverage_pct": 0.0,
+    "stale_or_unverifiable_symbols_excluded": 627
+  },
+  "universe_note": "Sembol listesi yalnizca tarama evrenini tanimlar; fiyat, degisim, hacim ve zaman damgalari Yahoo Finance'ten bagimsiz cekilir.",
   "market_snapshot": [],
   "modules": {
     "tavan_adaylari": {
+      "model": "YAHOO_1M_PRE_LIMIT_PRICE_VOLUME",
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
       "selected_count": 0,
       "candidates": []
     },
     "tavan_devam_adaylari": {
+      "model": "YAHOO_1M_CONTINUATION_PRICE_VOLUME",
+      "classification_threshold_pct": 9.0,
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
       "selected_count": 0,
       "candidates": []
     }
   },
-  "error_message": "YAHOO RADAR HATASI: Yahoo radar icin yeterli BIST sembol evreni bulunamadi.",
-  "data_note": "Bu tarama dongusunda kaynak verisi alinamadi; onceki dongunun adaylari guncel aday olarak kullanilmaz. | KAPANIS TARAMASI: seans sonrasi snapshot; canli fiyat degildir.",
+  "score_note": "0-100 siralama puanidir; olasilik veya getiri garantisi degildir.",
+  "data_note": "Yalnizca Yahoo Finance chart 1m verisi kullanilir. Sembol bazinda Yahoo zaman damgasi 20 dakikadan eskiyse aday havuzuna alinmaz. Yahoo resmi API degil, erisim kesilebilir veya gecikmeli olabilir. | KAPANIS TARAMASI: seans sonrasi snapshot; canli fiyat degildir.",
   "scan_type": "CLOSING",
   "closing_snapshot": true,
-  "closing_generated_at_utc": "2026-12-15T20:02:38.195196+00:00"
+  "closing_generated_at_utc": "2026-12-15T20:03:44.601025+00:00"
 }
