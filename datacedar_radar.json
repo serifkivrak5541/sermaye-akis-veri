@@ -4,10 +4,10 @@
   "mode": "INTRADAY_1M",
   "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "DATACEDAR",
-  "scan_cycle_id": "2026-12-15T19:58",
+  "scan_cycle_id": "2026-12-15T20:01",
   "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T19:58:39.099934+00:00",
-  "generated_at_tr": "2026-12-15T22:58:39.099934+03:00",
+  "generated_at_utc": "2026-12-15T20:01:02.596673+00:00",
+  "generated_at_tr": "2026-12-15T23:01:02.596673+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
     "breadth_positive_pct": null,

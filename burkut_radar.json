@@ -4,10 +4,10 @@
   "mode": "UNAVAILABLE",
   "status": "SOURCE_UNAVAILABLE",
   "data_source": "BURKUT",
-  "scan_cycle_id": "2026-12-15T19:58",
+  "scan_cycle_id": "2026-12-15T20:01",
   "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T19:58:39.128428+00:00",
-  "generated_at_tr": "2026-12-15T22:58:39.128428+03:00",
+  "generated_at_utc": "2026-12-15T20:01:02.642420+00:00",
+  "generated_at_tr": "2026-12-15T23:01:02.642420+03:00",
   "max_data_age_minutes": 20,
   "universe": {
     "source_rows": 0,
