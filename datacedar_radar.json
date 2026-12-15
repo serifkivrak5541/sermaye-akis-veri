@@ -1,13 +1,13 @@
 {
   "radar": "AI Tavan Radar - DataCedar",
-  "engine_version": "1.0-independent-datacedar-1m",
+  "engine_version": "1.1-independent-datacedar-session-close",
   "mode": "INTRADAY_1M",
   "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "DATACEDAR",
-  "scan_cycle_id": "2026-12-15T20:12",
+  "scan_cycle_id": "2026-12-15T20:27",
   "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T20:12:34.344075+00:00",
-  "generated_at_tr": "2026-12-15T23:12:34.344075+03:00",
+  "generated_at_utc": "2026-12-15T20:27:06.720474+00:00",
+  "generated_at_tr": "2026-12-15T23:27:06.720474+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
     "breadth_positive_pct": null,
