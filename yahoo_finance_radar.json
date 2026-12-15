@@ -1,0 +1,48 @@
+{
+  "radar": "AI Tavan Radar - Yahoo Finance",
+  "engine_version": "1.1-independent-yahoo-spark-chart-1m",
+  "mode": "INTRADAY_1M",
+  "status": "INSUFFICIENT_FRESH_COVERAGE",
+  "data_source": "YAHOO_FINANCE",
+  "scan_cycle_id": "2026-12-15T19:58",
+  "session_date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T20:00:48.380223+00:00",
+  "generated_at_tr": "2026-12-15T23:00:48.380223+03:00",
+  "max_data_age_minutes": 20,
+  "market_context": {
+    "breadth_positive_pct": null,
+    "universe_count": 0
+  },
+  "universe": {
+    "universe_total_symbols": 648,
+    "source_rows": 648,
+    "fresh_timestamp_symbols": 0,
+    "coverage_pct": 0.0,
+    "stale_or_unverifiable_symbols_excluded": 648
+  },
+  "universe_note": "Sembol listesi yalnizca tarama evrenini tanimlar; fiyat, degisim, hacim ve zaman damgalari Yahoo Finance'ten bagimsiz cekilir.",
+  "market_snapshot": [],
+  "modules": {
+    "tavan_adaylari": {
+      "model": "YAHOO_1M_PRE_LIMIT_PRICE_VOLUME",
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
+      "selected_count": 0,
+      "candidates": []
+    },
+    "tavan_devam_adaylari": {
+      "model": "YAHOO_1M_CONTINUATION_PRICE_VOLUME",
+      "classification_threshold_pct": 9.0,
+      "target": {
+        "main": 3,
+        "reserve": 2
+      },
+      "selected_count": 0,
+      "candidates": []
+    }
+  },
+  "score_note": "0-100 siralama puanidir; olasilik veya getiri garantisi degildir.",
+  "data_note": "Yalnizca Yahoo Finance chart 1m verisi kullanilir. Sembol bazinda Yahoo zaman damgasi 20 dakikadan eskiyse aday havuzuna alinmaz. Yahoo resmi API degil, erisim kesilebilir veya gecikmeli olabilir."
+}
