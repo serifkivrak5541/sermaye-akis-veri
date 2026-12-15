@@ -1,0 +1,35 @@
+{
+  "radar": "AI Tavan Radar - YAHOO_FINANCE",
+  "engine_version": "source-unavailable-wrapper",
+  "mode": "END_OF_DAY_CLOSE",
+  "status": "SOURCE_UNAVAILABLE",
+  "data_source": "YAHOO_FINANCE",
+  "scan_cycle_id": "CLOSE-2026-12-15T20:02+00:00",
+  "session_date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T20:02:38.475297+00:00",
+  "generated_at_tr": "2026-12-15T23:02:38.475297+03:00",
+  "max_data_age_minutes": 20,
+  "universe": {
+    "source_rows": 0,
+    "fresh_timestamp_symbols": 0,
+    "universe_total_symbols": 0,
+    "coverage_pct": 0,
+    "stale_or_unverifiable_symbols_excluded": 0
+  },
+  "market_snapshot": [],
+  "modules": {
+    "tavan_adaylari": {
+      "selected_count": 0,
+      "candidates": []
+    },
+    "tavan_devam_adaylari": {
+      "selected_count": 0,
+      "candidates": []
+    }
+  },
+  "error_message": "YAHOO RADAR HATASI: Yahoo radar icin yeterli BIST sembol evreni bulunamadi.",
+  "data_note": "Bu tarama dongusunda kaynak verisi alinamadi; onceki dongunun adaylari guncel aday olarak kullanilmaz. | KAPANIS TARAMASI: seans sonrasi snapshot; canli fiyat degildir.",
+  "scan_type": "CLOSING",
+  "closing_snapshot": true,
+  "closing_generated_at_utc": "2026-12-15T20:02:38.195196+00:00"
+}
