@@ -4,29 +4,78 @@
   "mode": "INTRADAY_1M",
   "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "DATACEDAR",
-  "scan_cycle_id": "2026-12-16T03:46",
+  "scan_cycle_id": "2026-12-16T08:23",
   "session_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T03:46:57.226796+00:00",
-  "generated_at_tr": "2026-12-16T06:46:57.226796+03:00",
+  "generated_at_utc": "2026-12-16T08:23:22.296559+00:00",
+  "generated_at_tr": "2026-12-16T11:23:22.296559+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
-    "breadth_positive_pct": null,
-    "universe_count": 0
+    "breadth_positive_pct": 50.0,
+    "universe_count": 4
   },
   "universe": {
     "worker_symbols_with_data": 608,
     "universe_total_symbols": 621,
-    "coverage_pct": 0.0,
-    "fresh_timestamp_symbols": 0,
-    "stale_or_unverifiable_symbols_excluded": 608,
+    "coverage_pct": 0.64,
+    "fresh_timestamp_symbols": 4,
+    "stale_or_unverifiable_symbols_excluded": 604,
     "worker_last_full_cycle_at_utc": "2026-12-15T15:27:31.636Z",
     "worker_scan_progress": {
-      "next_index": 378,
+      "next_index": 90,
       "total": 621,
       "completed_cycles": 2
     }
   },
-  "market_snapshot": [],
+  "market_snapshot": [
+    {
+      "symbol": "ARSAN",
+      "price": 3.08,
+      "high": 3.08,
+      "low": 3.08,
+      "daily_change_pct": 0.0,
+      "share_volume_lot": 2.0,
+      "source_timestamp_utc": "2026-12-16T08:04:00+00:00",
+      "received_timestamp_utc": "2026-12-16T08:22:00.248Z",
+      "data_age_minutes": 19.37,
+      "session_date": "2026-12-16"
+    },
+    {
+      "symbol": "ASUZU",
+      "price": 37.96,
+      "high": 37.96,
+      "low": 37.96,
+      "daily_change_pct": -0.37,
+      "share_volume_lot": 18.0,
+      "source_timestamp_utc": "2026-12-16T08:04:00+00:00",
+      "received_timestamp_utc": "2026-12-16T08:22:04.998Z",
+      "data_age_minutes": 19.37,
+      "session_date": "2026-12-16"
+    },
+    {
+      "symbol": "ATAKP",
+      "price": 32.88,
+      "high": 32.88,
+      "low": 32.88,
+      "daily_change_pct": 0.12,
+      "share_volume_lot": 129.0,
+      "source_timestamp_utc": "2026-12-16T08:04:00+00:00",
+      "received_timestamp_utc": "2026-12-16T08:22:07.673Z",
+      "data_age_minutes": 19.37,
+      "session_date": "2026-12-16"
+    },
+    {
+      "symbol": "AYCES",
+      "price": 288.25,
+      "high": 288.25,
+      "low": 288.25,
+      "daily_change_pct": 0.35,
+      "share_volume_lot": 46.0,
+      "source_timestamp_utc": "2026-12-16T08:04:00+00:00",
+      "received_timestamp_utc": "2026-12-16T08:22:17.156Z",
+      "data_age_minutes": 19.37,
+      "session_date": "2026-12-16"
+    }
+  ],
   "modules": {
     "tavan_adaylari": {
       "model": "DATACEDAR_1M_PRE_LIMIT_PRICE_VOLUME",
