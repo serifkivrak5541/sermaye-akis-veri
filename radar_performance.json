@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T03:08:08.961756+00:00",
+  "generated_at_utc": "2026-12-16T03:47:59.696845+00:00",
   "measurement_window_sessions": 30,
   "available_session_count": 2,
   "source_status": {
     "IS_YATIRIM": {
       "status": "FRESH_15M_DELAY_ESTIMATED",
-      "generated_at_utc": "2026-12-16T03:06:12.101172+00:00",
+      "generated_at_utc": "2026-12-16T03:46:54.498317+00:00",
       "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
-      "fresh_symbols": 628,
-      "universe_symbols": 628,
+      "fresh_symbols": 632,
+      "universe_symbols": 632,
       "coverage_pct": 100.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-16T03:06"
+      "scan_cycle_id": "2026-12-16T03:46"
     },
     "DATACEDAR": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-16T03:06:15.750428+00:00",
+      "generated_at_utc": "2026-12-16T03:46:57.226796+00:00",
       "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -28,24 +28,24 @@
       "universe_symbols": 621,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-16T03:06"
+      "scan_cycle_id": "2026-12-16T03:46"
     },
     "YAHOO_FINANCE": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-16T03:08:08.890726+00:00",
+      "generated_at_utc": "2026-12-16T03:47:59.613385+00:00",
       "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
       "fresh_symbols": 0,
-      "universe_symbols": 628,
+      "universe_symbols": 632,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-16T03:06"
+      "scan_cycle_id": "2026-12-16T03:46"
     },
     "BURKUT": {
       "status": "SOURCE_UNAVAILABLE",
-      "generated_at_utc": "2026-12-16T03:06:15.719215+00:00",
+      "generated_at_utc": "2026-12-16T03:46:57.295252+00:00",
       "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -54,7 +54,7 @@
       "universe_symbols": 0,
       "coverage_pct": null,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-16T03:06"
+      "scan_cycle_id": "2026-12-16T03:46"
     }
   },
   "summaries": [
