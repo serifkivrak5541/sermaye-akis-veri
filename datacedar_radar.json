@@ -6,8 +6,8 @@
   "data_source": "DATACEDAR",
   "scan_cycle_id": "2026-12-16T12:13",
   "session_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T12:13:23.189571+00:00",
-  "generated_at_tr": "2026-12-16T15:13:23.189571+03:00",
+  "generated_at_utc": "2026-12-16T12:14:02.367198+00:00",
+  "generated_at_tr": "2026-12-16T15:14:02.367198+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
     "breadth_positive_pct": null,
@@ -21,7 +21,7 @@
     "stale_or_unverifiable_symbols_excluded": 608,
     "worker_last_full_cycle_at_utc": "2026-12-16T10:09:32.649Z",
     "worker_scan_progress": {
-      "next_index": 489,
+      "next_index": 549,
       "total": 621,
       "completed_cycles": 3
     }
