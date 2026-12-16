@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T20:28:15.600845+00:00",
+  "generated_at_utc": "2026-12-16T03:08:08.961756+00:00",
   "measurement_window_sessions": 30,
-  "available_session_count": 1,
+  "available_session_count": 2,
   "source_status": {
     "IS_YATIRIM": {
       "status": "FRESH_15M_DELAY_ESTIMATED",
-      "generated_at_utc": "2026-12-15T20:27:02.902161+00:00",
-      "session_date": "2026-12-15",
-      "candidate_count": 10,
-      "accepted_signals": 10,
+      "generated_at_utc": "2026-12-16T03:06:12.101172+00:00",
+      "session_date": "2026-12-16",
+      "candidate_count": 0,
+      "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
-      "fresh_symbols": 627,
-      "universe_symbols": 627,
+      "fresh_symbols": 628,
+      "universe_symbols": 628,
       "coverage_pct": 100.0,
-      "average_candidate_data_age_minutes": 15.0,
-      "scan_cycle_id": "2026-12-15T20:27"
+      "average_candidate_data_age_minutes": null,
+      "scan_cycle_id": "2026-12-16T03:06"
     },
     "DATACEDAR": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-15T20:27:06.720474+00:00",
-      "session_date": "2026-12-15",
+      "generated_at_utc": "2026-12-16T03:06:15.750428+00:00",
+      "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
@@ -28,25 +28,25 @@
       "universe_symbols": 621,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-15T20:27"
+      "scan_cycle_id": "2026-12-16T03:06"
     },
     "YAHOO_FINANCE": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-15T20:28:15.519717+00:00",
-      "session_date": "2026-12-15",
+      "generated_at_utc": "2026-12-16T03:08:08.890726+00:00",
+      "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
       "fresh_symbols": 0,
-      "universe_symbols": 627,
+      "universe_symbols": 628,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-15T20:27"
+      "scan_cycle_id": "2026-12-16T03:06"
     },
     "BURKUT": {
       "status": "SOURCE_UNAVAILABLE",
-      "generated_at_utc": "2026-12-15T20:27:06.785592+00:00",
-      "session_date": "2026-12-15",
+      "generated_at_utc": "2026-12-16T03:06:15.719215+00:00",
+      "session_date": "2026-12-16",
       "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
@@ -54,7 +54,7 @@
       "universe_symbols": 0,
       "coverage_pct": null,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-15T20:27"
+      "scan_cycle_id": "2026-12-16T03:06"
     }
   },
   "summaries": [
@@ -348,6 +348,11 @@
   "intersections": [],
   "recent_sessions": [
     {
+      "session_date": "2026-12-16",
+      "signal_count": 0,
+      "signals": []
+    },
+    {
       "session_date": "2026-12-15",
       "signal_count": 40,
       "signals": [
@@ -372,10 +377,10 @@
           "closing_price": 47.8,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_ADAYLARI|SARAE|1|ANA",
@@ -398,10 +403,10 @@
           "closing_price": 47.8,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_ADAYLARI|SARAE|1|ANA",
@@ -424,10 +429,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_ADAYLARI|SARAE|1|ANA",
@@ -450,10 +455,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_ADAYLARI|KGYO|2|ANA",
@@ -476,10 +481,10 @@
           "closing_price": 7.13,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_ADAYLARI|KGYO|2|ANA",
@@ -502,10 +507,10 @@
           "closing_price": 7.13,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_ADAYLARI|KGYO|2|ANA",
@@ -528,10 +533,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_ADAYLARI|KGYO|2|ANA",
@@ -554,10 +559,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_ADAYLARI|IZENR|3|ANA",
@@ -580,10 +585,10 @@
           "closing_price": 3.77,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_ADAYLARI|IZENR|3|ANA",
@@ -606,10 +611,10 @@
           "closing_price": 3.77,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_ADAYLARI|IZENR|3|ANA",
@@ -632,10 +637,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_ADAYLARI|IZENR|3|ANA",
@@ -658,10 +663,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_ADAYLARI|PGSUS|4|YEDEK",
@@ -684,10 +689,10 @@
           "closing_price": 165.4,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_ADAYLARI|PGSUS|4|YEDEK",
@@ -710,10 +715,10 @@
           "closing_price": 165.4,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_ADAYLARI|PGSUS|4|YEDEK",
@@ -736,10 +741,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_ADAYLARI|PGSUS|4|YEDEK",
@@ -762,10 +767,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_ADAYLARI|GOLDA|5|YEDEK",
@@ -788,10 +793,10 @@
           "closing_price": 5.62,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_ADAYLARI|GOLDA|5|YEDEK",
@@ -814,10 +819,10 @@
           "closing_price": 5.62,
           "tavan_proxy_hit": false,
           "closing_tavan_proxy_hit": false,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_ADAYLARI|GOLDA|5|YEDEK",
@@ -840,10 +845,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_ADAYLARI|GOLDA|5|YEDEK",
@@ -866,10 +871,10 @@
           "closing_price": null,
           "tavan_proxy_hit": null,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_DEVAM|NETGL|1|ANA",
@@ -892,10 +897,10 @@
           "closing_price": 17.63,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_DEVAM|NETGL|1|ANA",
@@ -918,10 +923,10 @@
           "closing_price": 17.63,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_DEVAM|NETGL|1|ANA",
@@ -944,10 +949,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_DEVAM|NETGL|1|ANA",
@@ -970,10 +975,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_DEVAM|POLHO|2|ANA",
@@ -996,10 +1001,10 @@
           "closing_price": 21.8,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_DEVAM|POLHO|2|ANA",
@@ -1022,10 +1027,10 @@
           "closing_price": 21.8,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_DEVAM|POLHO|2|ANA",
@@ -1048,10 +1053,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_DEVAM|POLHO|2|ANA",
@@ -1074,10 +1079,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_DEVAM|EMKEL|3|ANA",
@@ -1100,10 +1105,10 @@
           "closing_price": 5.39,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_DEVAM|EMKEL|3|ANA",
@@ -1126,10 +1131,10 @@
           "closing_price": 5.39,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_DEVAM|EMKEL|3|ANA",
@@ -1152,10 +1157,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_DEVAM|EMKEL|3|ANA",
@@ -1178,10 +1183,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_DEVAM|ANGEN|4|YEDEK",
@@ -1204,10 +1209,10 @@
           "closing_price": 7.06,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_DEVAM|ANGEN|4|YEDEK",
@@ -1230,10 +1235,10 @@
           "closing_price": 7.06,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_DEVAM|ANGEN|4|YEDEK",
@@ -1256,10 +1261,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_DEVAM|ANGEN|4|YEDEK",
@@ -1282,10 +1287,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:01:02.597833+00:00|TAVAN_DEVAM|RTALB|5|YEDEK",
@@ -1308,10 +1313,10 @@
           "closing_price": 2.32,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:02:53.287126+00:00|TAVAN_DEVAM|RTALB|5|YEDEK",
@@ -1334,10 +1339,10 @@
           "closing_price": 2.32,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": true,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "SESSION_CLOSED"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:12:31.182691+00:00|TAVAN_DEVAM|RTALB|5|YEDEK",
@@ -1360,10 +1365,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         },
         {
           "signal_id": "IS_YATIRIM|2026-12-15|2026-12-15T20:27:02.902161+00:00|TAVAN_DEVAM|RTALB|5|YEDEK",
@@ -1386,10 +1391,10 @@
           "closing_price": null,
           "tavan_proxy_hit": true,
           "closing_tavan_proxy_hit": null,
-          "next_session_max_return_pct": null,
+          "next_session_max_return_pct": 0.0,
           "next_session_close_return_pct": null,
           "next_session_tavan_proxy_hit": null,
-          "outcome_status": "TRACKING"
+          "outcome_status": "NEXT_SESSION_IN_PROGRESS"
         }
       ]
     }

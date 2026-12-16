@@ -4,21 +4,21 @@
   "mode": "INTRADAY_1M",
   "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "YAHOO_FINANCE",
-  "scan_cycle_id": "2026-12-15T20:27",
-  "session_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T20:28:15.519717+00:00",
-  "generated_at_tr": "2026-12-15T23:28:15.519717+03:00",
+  "scan_cycle_id": "2026-12-16T03:06",
+  "session_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T03:08:08.890726+00:00",
+  "generated_at_tr": "2026-12-16T06:08:08.890726+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
     "breadth_positive_pct": null,
     "universe_count": 0
   },
   "universe": {
-    "universe_total_symbols": 627,
-    "source_rows": 627,
+    "universe_total_symbols": 628,
+    "source_rows": 628,
     "fresh_timestamp_symbols": 0,
     "coverage_pct": 0.0,
-    "stale_or_unverifiable_symbols_excluded": 627
+    "stale_or_unverifiable_symbols_excluded": 628
   },
   "universe_note": "Sembol listesi yalnizca tarama evrenini tanimlar; fiyat, degisim, hacim ve zaman damgalari Yahoo Finance'ten bagimsiz cekilir.",
   "market_snapshot": [],
