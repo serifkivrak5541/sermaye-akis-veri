@@ -2,164 +2,31 @@
   "radar": "AI Tavan Radar - DataCedar",
   "engine_version": "1.1-independent-datacedar-session-close",
   "mode": "INTRADAY_1M",
-  "status": "FRESH_PARTIAL_COVERAGE",
+  "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "DATACEDAR",
-  "scan_cycle_id": "2026-12-16T12:34",
+  "scan_cycle_id": "2026-12-16T13:22",
   "session_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T12:34:33.645589+00:00",
-  "generated_at_tr": "2026-12-16T15:34:33.645589+03:00",
+  "generated_at_utc": "2026-12-16T13:22:26.690150+00:00",
+  "generated_at_tr": "2026-12-16T16:22:26.690150+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
-    "breadth_positive_pct": 9.09,
-    "universe_count": 11
+    "breadth_positive_pct": null,
+    "universe_count": 0
   },
   "universe": {
     "worker_symbols_with_data": 608,
     "universe_total_symbols": 621,
-    "coverage_pct": 1.77,
-    "fresh_timestamp_symbols": 11,
-    "stale_or_unverifiable_symbols_excluded": 597,
+    "coverage_pct": 0.0,
+    "fresh_timestamp_symbols": 0,
+    "stale_or_unverifiable_symbols_excluded": 608,
     "worker_last_full_cycle_at_utc": "2026-12-16T10:09:32.649Z",
     "worker_scan_progress": {
-      "next_index": 447,
+      "next_index": 603,
       "total": 621,
       "completed_cycles": 3
     }
   },
-  "market_snapshot": [
-    {
-      "symbol": "KTLEV",
-      "price": 11.8,
-      "high": 11.8,
-      "low": 11.8,
-      "daily_change_pct": -9.99,
-      "share_volume_lot": 20237.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:17.022Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "KTSKR",
-      "price": 42.82,
-      "high": 42.82,
-      "low": 42.82,
-      "daily_change_pct": -0.83,
-      "share_volume_lot": 25.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:17.022Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "LILAK",
-      "price": 18.68,
-      "high": 18.68,
-      "low": 18.68,
-      "daily_change_pct": -2.25,
-      "share_volume_lot": 682.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:22.848Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "MANAS",
-      "price": 5.14,
-      "high": 5.14,
-      "low": 5.14,
-      "daily_change_pct": -9.98,
-      "share_volume_lot": 17927.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:36.191Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "MAVI",
-      "price": 26.88,
-      "high": 26.88,
-      "low": 26.88,
-      "daily_change_pct": 2.28,
-      "share_volume_lot": 18307.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:45.065Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "MGROS",
-      "price": 408.75,
-      "high": 408.75,
-      "low": 408.75,
-      "daily_change_pct": -2.62,
-      "share_volume_lot": 355.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:32:54.956Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "ODINE",
-      "price": 60.8,
-      "high": 60.8,
-      "low": 60.8,
-      "daily_change_pct": -7.46,
-      "share_volume_lot": 4234.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:33:17.397Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "ORGE",
-      "price": 16.9,
-      "high": 16.9,
-      "low": 16.9,
-      "daily_change_pct": -1.17,
-      "share_volume_lot": 200.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:33:22.502Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "OYAKC",
-      "price": 17.35,
-      "high": 17.35,
-      "low": 17.35,
-      "daily_change_pct": -1.53,
-      "share_volume_lot": 1063.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:33:27.359Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "OYLUM",
-      "price": 5.68,
-      "high": 5.68,
-      "low": 5.68,
-      "daily_change_pct": -4.05,
-      "share_volume_lot": 35445.0,
-      "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:33:29.736Z",
-      "data_age_minutes": 19.56,
-      "session_date": "2026-12-16"
-    },
-    {
-      "symbol": "OZATD",
-      "price": 91.1,
-      "high": 91.1,
-      "low": 91.1,
-      "daily_change_pct": -3.9,
-      "share_volume_lot": 303.0,
-      "source_timestamp_utc": "2026-12-16T12:16:00+00:00",
-      "received_timestamp_utc": "2026-12-16T12:33:32.535Z",
-      "data_age_minutes": 18.56,
-      "session_date": "2026-12-16"
-    }
-  ],
+  "market_snapshot": [],
   "modules": {
     "tavan_adaylari": {
       "model": "DATACEDAR_1M_PRE_LIMIT_PRICE_VOLUME",
@@ -167,35 +34,8 @@
         "main": 3,
         "reserve": 2
       },
-      "selected_count": 1,
-      "candidates": [
-        {
-          "symbol": "MAVI",
-          "name": "Mavi Giyim Sanayi ve Ticaret A.S.",
-          "price": 26.88,
-          "daily_change_pct": 2.28,
-          "turnover_try": null,
-          "share_volume_lot": 18307.0,
-          "session_high": 26.94,
-          "session_low": 26.88,
-          "updated_at": "2026-12-16T12:15:00+00:00",
-          "source_timestamp_utc": "2026-12-16T12:15:00+00:00",
-          "source_timestamp_tr": "2026-12-16T15:15:00+03:00",
-          "received_timestamp_utc": "2026-12-16T12:32:45.065Z",
-          "data_age_minutes": 19.56,
-          "data_status": "FRESH_INTRADAY_1M",
-          "source_name": "DATACEDAR",
-          "data_mode": "INTRADAY_1M",
-          "session_date": "2026-12-16",
-          "candidate_score": 50.0,
-          "ranking_score_not_probability": 50.0,
-          "official_limit_confirmation": "YUZDE9_OPERASYONEL_PROXY_RESmi_TEYIT_DEGIL",
-          "risk_note": "Yalnizca DataCedar 1 dakikalik fiyat, gunluk degisim ve lot hacmi siralamasi; emir defteri/KAP teyidi dahil degil.",
-          "module": "TAVAN_ADAYLARI",
-          "rank": 1,
-          "role": "ANA"
-        }
-      ]
+      "selected_count": 0,
+      "candidates": []
     },
     "tavan_devam_adaylari": {
       "model": "DATACEDAR_1M_CONTINUATION_PRICE_VOLUME",
