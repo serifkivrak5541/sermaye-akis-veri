@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T19:27:55.493688+00:00",
+  "generated_at_utc": "2026-12-17T19:30:44.257884+00:00",
   "measurement_window_sessions": 30,
   "available_session_count": 3,
   "source_status": {
     "IS_YATIRIM": {
       "status": "SESSION_CLOSED",
-      "generated_at_utc": "2026-12-17T19:26:44.917737+00:00",
+      "generated_at_utc": "2026-12-17T19:28:44.642808+00:00",
       "session_date": "2026-12-17",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -15,7 +15,7 @@
       "universe_symbols": 0,
       "coverage_pct": null,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-17T19:26"
+      "scan_cycle_id": "2026-12-17T19:28"
     },
     "DATACEDAR": {
       "status": "NOT_CONNECTED",
@@ -23,7 +23,7 @@
     },
     "YAHOO_FINANCE": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-17T19:27:55.260082+00:00",
+      "generated_at_utc": "2026-12-17T19:30:43.972273+00:00",
       "session_date": "2026-12-17",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -32,20 +32,20 @@
       "universe_symbols": 648,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-17T19:26"
+      "scan_cycle_id": "2026-12-17T19:28"
     },
     "BURKUT": {
-      "status": "FRESH_INTRADAY_DATA",
-      "generated_at_utc": "2026-12-17T10:37:12.637636+00:00",
+      "status": "SOURCE_UNAVAILABLE",
+      "generated_at_utc": "2026-12-17T19:28:44.758760+00:00",
       "session_date": "2026-12-17",
-      "candidate_count": 10,
+      "candidate_count": 0,
       "accepted_signals": 0,
       "rejected_stale_or_invalid": 0,
-      "fresh_symbols": 648,
-      "universe_symbols": 652,
-      "coverage_pct": 99.39,
+      "fresh_symbols": 0,
+      "universe_symbols": 0,
+      "coverage_pct": null,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-17T10:37"
+      "scan_cycle_id": "2026-12-17T19:28"
     }
   },
   "summaries": [
