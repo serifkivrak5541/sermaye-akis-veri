@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T16:55:51.562995+00:00",
+  "generated_at_utc": "2026-12-17T19:27:55.493688+00:00",
   "measurement_window_sessions": 30,
   "available_session_count": 3,
   "source_status": {
     "IS_YATIRIM": {
       "status": "SESSION_CLOSED",
-      "generated_at_utc": "2026-12-17T16:54:42.426678+00:00",
+      "generated_at_utc": "2026-12-17T19:26:44.917737+00:00",
       "session_date": "2026-12-17",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -15,7 +15,7 @@
       "universe_symbols": 0,
       "coverage_pct": null,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-17T16:54"
+      "scan_cycle_id": "2026-12-17T19:26"
     },
     "DATACEDAR": {
       "status": "NOT_CONNECTED",
@@ -23,7 +23,7 @@
     },
     "YAHOO_FINANCE": {
       "status": "INSUFFICIENT_FRESH_COVERAGE",
-      "generated_at_utc": "2026-12-17T16:55:51.275941+00:00",
+      "generated_at_utc": "2026-12-17T19:27:55.260082+00:00",
       "session_date": "2026-12-17",
       "candidate_count": 0,
       "accepted_signals": 0,
@@ -32,7 +32,7 @@
       "universe_symbols": 648,
       "coverage_pct": 0.0,
       "average_candidate_data_age_minutes": null,
-      "scan_cycle_id": "2026-12-17T16:54"
+      "scan_cycle_id": "2026-12-17T19:26"
     },
     "BURKUT": {
       "status": "FRESH_INTRADAY_DATA",

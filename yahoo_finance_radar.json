@@ -4,10 +4,10 @@
   "mode": "INTRADAY_1M",
   "status": "INSUFFICIENT_FRESH_COVERAGE",
   "data_source": "YAHOO_FINANCE",
-  "scan_cycle_id": "2026-12-17T16:54",
+  "scan_cycle_id": "2026-12-17T19:26",
   "session_date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T16:55:51.275941+00:00",
-  "generated_at_tr": "2026-12-17T19:55:51.275941+03:00",
+  "generated_at_utc": "2026-12-17T19:27:55.260082+00:00",
+  "generated_at_tr": "2026-12-17T22:27:55.260082+03:00",
   "max_data_age_minutes": 20,
   "market_context": {
     "breadth_positive_pct": null,
