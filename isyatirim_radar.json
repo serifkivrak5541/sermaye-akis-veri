@@ -4,10 +4,10 @@
   "mode": "SESSION_CLOSED",
   "status": "SESSION_CLOSED",
   "data_source": "IS_YATIRIM",
-  "scan_cycle_id": "2026-12-17T19:28",
+  "scan_cycle_id": "2026-12-17T19:30",
   "session_date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T19:28:44.642808+00:00",
-  "generated_at_tr": "2026-12-17T22:28:44.642808+03:00",
+  "generated_at_utc": "2026-12-17T19:30:59.306108+00:00",
+  "generated_at_tr": "2026-12-17T22:30:59.306108+03:00",
   "max_data_age_minutes": 15,
   "timestamp_policy": {
     "per_symbol_timestamp_available": false,
